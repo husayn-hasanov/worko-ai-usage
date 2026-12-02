@@ -32,7 +32,7 @@ document = {
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
     "name": "worko-ai-usage",
-    "documentNamespace": "https://github.com/revolution-uz/worko-ai-usage/sbom/" + os.environ.get("GITHUB_SHA", "local"),
+    "documentNamespace": "https://github.com/husayn-hasanov/worko-ai-usage/sbom/" + os.environ.get("GITHUB_SHA", "local"),
     "creationInfo": {
         "creators": ["Tool: worko-ai-usage-sbom-generator"],
         "created": subprocess.check_output(["date", "-u", "+%Y-%m-%dT%H:%M:%SZ"], text=True).strip(),

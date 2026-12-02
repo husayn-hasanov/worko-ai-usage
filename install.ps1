@@ -1,5 +1,5 @@
 $ErrorActionPreference = "Stop"
-$Repository = "revolution-uz/worko-ai-usage"
+$Repository = "husayn-hasanov/worko-ai-usage"
 $Architecture = [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture.ToString().ToLowerInvariant()
 
 switch ($Architecture) {

@@ -17,6 +17,6 @@ The collector is designed to upload token counters and provider-reported utiliza
 Release archives include SHA-256 checksums and GitHub artifact attestations. Verify a downloaded release with:
 
 ```bash
-gh attestation verify worko-ai-usage-*.tar.gz -R revolution-uz/worko-ai-usage
+gh attestation verify worko-ai-usage-*.tar.gz -R husayn-hasanov/worko-ai-usage
 sha256sum --check SHA256SUMS
 ```

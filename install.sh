@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPOSITORY="revolution-uz/worko-ai-usage"
+REPOSITORY="husayn-hasanov/worko-ai-usage"
 INSTALL_DIR="${HOME}/.local/bin"
 TARGET="${INSTALL_DIR}/worko-ai-usage"
 OS="$(uname -s)"

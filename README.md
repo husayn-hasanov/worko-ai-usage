@@ -9,7 +9,7 @@ Every release contains SHA-256 checksums, an SPDX 2.3 SBOM, and GitHub/Sigstore 
 ### macOS and Linux
 
 ```bash
-curl -fsSL https://github.com/revolution-uz/worko-ai-usage/releases/latest/download/install.sh | bash
+curl -fsSL https://github.com/husayn-hasanov/worko-ai-usage/releases/latest/download/install.sh | bash
 ```
 
 The installer connects to `https://hr-platform.uz` by default. After installation,
@@ -29,7 +29,7 @@ collector.
 For a different Worko deployment, pass its HTTPS URL:
 
 ```bash
-curl -fsSL https://github.com/revolution-uz/worko-ai-usage/releases/latest/download/install.sh | bash -s -- --url https://hr.example.com
+curl -fsSL https://github.com/husayn-hasanov/worko-ai-usage/releases/latest/download/install.sh | bash -s -- --url https://hr.example.com
 ```
 
 The installer detects Intel/Apple Silicon or x86_64/ARM64, installs to
@@ -42,7 +42,7 @@ login automatically; after installation, run `worko-ai-usage login` or
 Run PowerShell as the current user:
 
 ```powershell
-irm https://github.com/revolution-uz/worko-ai-usage/releases/latest/download/install.ps1 | iex
+irm https://github.com/husayn-hasanov/worko-ai-usage/releases/latest/download/install.ps1 | iex
 ```
 
 The installer detects x64/ARM64, installs under `%LOCALAPPDATA%\WorkoAiUsage`,
@@ -113,7 +113,7 @@ Pushing a `v*` tag builds GitHub Actions release binaries for macOS, Linux, and 
 Verify a release archive independently:
 
 ```bash
-gh attestation verify worko-ai-usage-*.tar.gz -R revolution-uz/worko-ai-usage
+gh attestation verify worko-ai-usage-*.tar.gz -R husayn-hasanov/worko-ai-usage
 sha256sum --check SHA256SUMS
 ```
 
